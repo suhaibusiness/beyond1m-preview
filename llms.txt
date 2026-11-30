@@ -7,6 +7,7 @@ First step: a free website health check. Booking: https://calendly.com/suhaibusi
 ## Pages
 - [Case study: a hacked website cleaned and hardened in one day](https://beyond1m.com/work/hacked-website-clean-up/)
 - [Free website health check](https://beyond1m.com/health-check/): what it covers and how to get one
+- [Free tools](https://beyond1m.com/tools/): website risk scorecard, links to check a site from outside, and an estimate of what slow replies cost
 - [Client acquisition](https://beyond1m.com/services/client-acquisition/)
 - [Marketing: SEO and AI search](https://beyond1m.com/services/marketing/)
 - [Websites: upgrades, rebuilds, new sites](https://beyond1m.com/services/websites/)
